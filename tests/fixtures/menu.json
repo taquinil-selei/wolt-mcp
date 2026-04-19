@@ -1,0 +1,44 @@
+{
+  "currency": "CZK",
+  "categories": [
+    {
+      "id": "c-burgers",
+      "name": "Burgers",
+      "description": "Smashed beef patties",
+      "item_ids": ["i-double-royal", "i-veggie-royal"]
+    },
+    {
+      "id": "c-sides",
+      "name": "Sides",
+      "item_ids": ["i-fries"]
+    }
+  ],
+  "items": [
+    {
+      "id": "i-double-royal",
+      "name": "Double Royal Menu",
+      "description": "Two patties, fries, drink",
+      "baseprice": 18900,
+      "enabled": true,
+      "category": "c-burgers",
+      "image": "https://imageproxy.wolt.com/double-royal.jpg",
+      "options": [
+        {"id": "o-cheese", "name": "Extra cheese", "price": 1500}
+      ]
+    },
+    {
+      "id": "i-veggie-royal",
+      "name": "Veggie Royal",
+      "baseprice": 17900,
+      "enabled": true,
+      "category": "c-burgers"
+    },
+    {
+      "id": "i-fries",
+      "name": "Large Fries",
+      "baseprice": 5900,
+      "enabled": true,
+      "category": "c-sides"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "sections": [
+    {
+      "name": "venues",
+      "items": [
+        {
+          "venue": {
+            "id": "v-sasazu",
+            "slug": "sasazu",
+            "name": "SaSaZu",
+            "online": true,
+            "rating": {"score": 4.6},
+            "estimate": {"mean": 25, "min": 20, "max": 30},
+            "delivery_price_int": 4900,
+            "min_order_no_surcharge": 30000,
+            "price_range": 3,
+            "currency": "CZK",
+            "tags": ["asian", "sushi"],
+            "address": "Bubenske nabrezi 306, Praha 7",
+            "city": "Prague",
+            "image": {"url": "https://imageproxy.wolt.com/sasazu.jpg"}
+          }
+        },
+        {
+          "venue": {
+            "id": "v-wok",
+            "slug": "wok-in-the-box",
+            "name": "Wok in the Box",
+            "online": true,
+            "rating": {"score": 4.4},
+            "estimate": {"mean": 32},
+            "delivery_price_int": 2900,
+            "min_order_no_surcharge": 15000,
+            "price_range": 1,
+            "currency": "CZK",
+            "tags": ["asian", "noodles"]
+          }
+        },
+        {
+          "venue": {
+            "id": "v-banhmi",
+            "slug": "banh-mi-ba",
+            "name": "Banh-mi-ba",
+            "online": false,
+            "rating": {"score": 4.5},
+            "estimate": {"mean": 38},
+            "delivery_price_int": 3900,
+            "price_range": 2,
+            "currency": "CZK",
+            "tags": ["asian", "vietnamese"]
+          }
+        },
+        {
+          "venue": {
+            "id": "v-pizza",
+            "slug": "pizza-roma",
+            "name": "Pizza Roma",
+            "online": true,
+            "rating": {"score": 4.1},
+            "estimate": {"mean": 45},
+            "delivery_price_int": 3500,
+            "price_range": 2,
+            "currency": "CZK",
+            "tags": ["pizza", "italian"]
+          }
+        }
+      ]
+    }
+  ]
+}
