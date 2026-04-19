@@ -1,0 +1,21 @@
+{
+  "sections": [
+    {
+      "name": "items",
+      "items": [
+        {
+          "venue": {"slug": "wok-in-the-box", "name": "Wok in the Box", "currency": "CZK"},
+          "item": {"id": "i-padthai-wok", "name": "Pad Thai", "baseprice": 18900}
+        },
+        {
+          "venue": {"slug": "sasazu", "name": "SaSaZu", "currency": "CZK"},
+          "item": {"id": "i-padthai-sasa", "name": "Pad Thai (signature)", "baseprice": 32900}
+        },
+        {
+          "venue": {"slug": "banh-mi-ba", "name": "Banh-mi-ba", "currency": "CZK"},
+          "item": {"id": "i-padthai-banh", "name": "Pad Thai bowl", "baseprice": 22900}
+        }
+      ]
+    }
+  ]
+}
